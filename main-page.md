@@ -1,0 +1,17 @@
+# Welcome to the ICE_MCI_Mod wiki!
+
+## the layouts of all the levels in both SHQ and Minecraft
+![](https://github.com/it0sat0/ICE_MCI_Mod/blob/wiki/images/MC-1.png)![](https://github.com/it0sat0/ICE_MCI_Mod/blob/wiki/images/MC-2.png)
+![](https://github.com/it0sat0/ICE_MCI_Mod/blob/wiki/images/MC-6.png)![](https://github.com/it0sat0/ICE_MCI_Mod/blob/wiki/images/MC-8.png)
+![](https://github.com/it0sat0/ICE_MCI_Mod/blob/wiki/images/MC-11.png)![](https://github.com/it0sat0/ICE_MCI_Mod/blob/wiki/images/SHQ-1.PNG)
+![](https://github.com/it0sat0/ICE_MCI_Mod/blob/wiki/images/SHQ-2.PNG)![](https://github.com/it0sat0/ICE_MCI_Mod/blob/wiki/images/SHQ-6.PNG)
+![](https://github.com/it0sat0/ICE_MCI_Mod/blob/wiki/images/SHQ-8.PNG)![](https://github.com/it0sat0/ICE_MCI_Mod/blob/wiki/images/SHQ-11.PNG)
+
+## the source code of the proposed system
+
+## the questionnaire in use as well as raw questionnaire results from the participants
+
+## a demo video of the proposed Minecraft mod’s gameplay
+
+
+the layouts of all the levels in both SHQ and Minecraft, the source code of the proposed system, the questionnaire in use as well as raw questionnaire results from the participants, a demo video of the proposed Minecraft mod’s gameplay.
