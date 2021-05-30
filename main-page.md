@@ -4,6 +4,8 @@ the layouts of all the levels in both SHQ and Minecraft, the source code of the 
 
 
 ## Layouts of all the counterpart levels in SHQ and Minecraft
+<img src="https://github.com/it0sat0/ICE_MCI_Mod/blob/wiki/images/MC-1.png"> <img src="https://github.com/it0sat0/ICE_MCI_Mod/blob/wiki/images/MC-2.png">
+
 ![](https://github.com/it0sat0/ICE_MCI_Mod/blob/wiki/images/MC-1.png)![](https://github.com/it0sat0/ICE_MCI_Mod/blob/wiki/images/MC-2.png)
 ![](https://github.com/it0sat0/ICE_MCI_Mod/blob/wiki/images/MC-6.png)![](https://github.com/it0sat0/ICE_MCI_Mod/blob/wiki/images/MC-8.png)
 ![](https://github.com/it0sat0/ICE_MCI_Mod/blob/wiki/images/MC-11.png)![](https://github.com/it0sat0/ICE_MCI_Mod/blob/wiki/images/SHQ-1.PNG)
