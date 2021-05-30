@@ -19,4 +19,4 @@ the layouts of all the levels in both SHQ and Minecraft, the source code of the 
 ## Questionnaire in use as well as raw questionnaire results from the participants
 
 ## Demo video of our Minecraft mod’s gameplay
-[![](https://img.youtube.com/vi/9Ge5omff0nU/0.jpg)](https://www.youtube.com/watch?v=9Ge5omff0nU)
+<!-- [![](https://img.youtube.com/vi/9Ge5omff0nU/0.jpg)](https://www.youtube.com/watch?v=9Ge5omff0nU) -->
