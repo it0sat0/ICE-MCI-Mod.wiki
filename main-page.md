@@ -16,6 +16,7 @@
 
 ## Questionnaire in use as well as raw questionnaire results from the participants
 |type|English|日本語(Japanese)|
+|---|---|---|
 |---|Your level of familiarity with Twitch | Twitchの親しみやすさ|
 |---|Which of the following categories best describes your experience on adventure games? | あなたのアドベンチャーゲームの経験に関して、以下のカテゴリのうちどれが最も当てはまりますか？|
 |---|Which of the following categories best describes your experience on Minecraft? | あなたのマインクラフトの経験に関して、以下のカテゴリのうちどれが最も当てはまりますか？|
