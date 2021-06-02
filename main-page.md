@@ -2,16 +2,22 @@
 
 
 ## Layouts of all the counterpart levels in SHQ and Minecraft
+<center>
+Level 1 / Level 1
 <img src="https://github.com/it0sat0/ICE_MCI_Mod/blob/wiki/images/SHQ-1.PNG" width=250em height=250em> <img src="https://github.com/it0sat0/ICE_MCI_Mod/blob/wiki/images/MC-1.png" width=250em height=250em>
 
+Level 2 / Level 2
 <img src="https://github.com/it0sat0/ICE_MCI_Mod/blob/wiki/images/SHQ-2.PNG" width=250em height=250em> <img src="https://github.com/it0sat0/ICE_MCI_Mod/blob/wiki/images/MC-2.png" width=250em height=250em>
 
+Level 6 / Level 3
 <img src="https://github.com/it0sat0/ICE_MCI_Mod/blob/wiki/images/SHQ-6.PNG" width=250em height=250em> <img src="https://github.com/it0sat0/ICE_MCI_Mod/blob/wiki/images/MC-6.png" width=250em height=250em>
 
+Level 8 / Level 4
 <img src="https://github.com/it0sat0/ICE_MCI_Mod/blob/wiki/images/SHQ-8.PNG" width=250em height=250em> <img src="https://github.com/it0sat0/ICE_MCI_Mod/blob/wiki/images/MC-8.png" width=250em height=250em>
 
+Level 11 / Level 5
 <img src="https://github.com/it0sat0/ICE_MCI_Mod/blob/wiki/images/SHQ-11.PNG" width=250em height=250em> <img src="https://github.com/it0sat0/ICE_MCI_Mod/blob/wiki/images/MC-11.png" width=250em height=250em>
-
+</center>
 ##  Source code of the proposed system
 
 ## Questionnaire in use as well as raw questionnaire results from the participants
