@@ -2,7 +2,7 @@
 
 
 ## Layouts of all the counterpart levels in SHQ and Minecraft
-<center>
+
 ### Level 1 / Level 1<br>
 <img src="https://github.com/it0sat0/ICE_MCI_Mod/blob/wiki/images/SHQ-1.PNG" width=250em height=250em> <img src="https://github.com/it0sat0/ICE_MCI_Mod/blob/wiki/images/MC-1.png" width=250em height=250em><br>
 <br>
@@ -18,7 +18,6 @@
 ### Level 11 / Level 5<br>
 <img src="https://github.com/it0sat0/ICE_MCI_Mod/blob/wiki/images/SHQ-11.PNG" width=250em height=250em> <img src="https://github.com/it0sat0/ICE_MCI_Mod/blob/wiki/images/MC-11.png" width=250em height=250em><br>
 
-</center>
 
 ##  Source code of the proposed system
 
