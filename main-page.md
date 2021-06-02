@@ -1,6 +1,4 @@
-# Welcome to the ICE_MCI_Mod wiki!
-
-the layouts of all the levels in both SHQ and Minecraft, the source code of the proposed system, the questionnaire in use as well as raw questionnaire results from the participants, a demo video of the proposed Minecraft mod’s gameplay.
+# Welcome to the ICE-MCI-Mod wiki!
 
 
 ## Layouts of all the counterpart levels in SHQ and Minecraft
@@ -19,4 +17,4 @@ the layouts of all the levels in both SHQ and Minecraft, the source code of the 
 ## Questionnaire in use as well as raw questionnaire results from the participants
 
 ## Demo video of our Minecraft mod’s gameplay
-<!-- [![](https://img.youtube.com/vi/9Ge5omff0nU/0.jpg)](https://www.youtube.com/watch?v=9Ge5omff0nU) -->
+<!-- [![](https://img.youtube.com/vi/spEoR9wM0CE/0.jpg)](https://www.youtube.com/watch?v=spEoR9wM0CE) -->
