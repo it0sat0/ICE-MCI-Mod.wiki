@@ -15,18 +15,22 @@
 ##  Source code of the proposed system
 
 ## Questionnaire in use as well as raw questionnaire results from the participants
+|type|English|日本語(Japanese)|
 |---|Your level of familiarity with Twitch | Twitchの親しみやすさ|
-|---|---|---|
 |---|Which of the following categories best describes your experience on adventure games? | あなたのアドベンチャーゲームの経験に関して、以下のカテゴリのうちどれが最も当てはまりますか？|
-|---|---|---|
 |---|Which of the following categories best describes your experience on Minecraft? | あなたのマインクラフトの経験に関して、以下のカテゴリのうちどれが最も当てはまりますか？|
-|---|---|---|
 |---|I think it is easy to learn how to play the game by sending chat messages.|チャットメッセージの送信によるこのゲームのプレイ方法は学びやすいと思った。|
-|---|---|---|
 |---|I find the controls of the game by sending chat messages to be straightforward.|チャットメッセージの送信によるこのゲームの操作方法は直感的だと感じた。|
-|---|---|---|
 |---|I always know how to achieve my goals/objectives in the game.|このゲーム内の自分の課題・目標を達成する方法を常に把握できた。|
-|---|---|---|
+|---|I feel detached from the outside world while playing the game.|このゲームをプレイしている間、ゲーム以外のことから意識が切り離されたと感じた。|
+|---|I do not care to check events that are happening in the real world during the game.|このゲームをプレイしている間、周りのことが気にならなかった。|
+|---|I cannot tell that I am getting tired while playing the game.|このゲームをプレイしている間、疲れていると感じなかった。|
+|---|I think the game is fun.|このゲームは面白いと思った。|
+|---|I enjoy playing the game.|このゲームをプレイすることは楽しかった。|
+|---|I feel bored while playing the game.|このゲームは退屈だと感じた。|
+|---|I feel the game allows me to be imaginative.|このゲームは、想像を膨らませてくれるゲームだと感じた。|
+|---|I feel creative while playing the game.|このゲームをプレイしている間、創造的になった。|
+|---|I feel the game gives me enough freedom to act how I want.|このゲームは自分が好きなように行動するのに十分な自由を与えてくれた。|
 |---|---|---|
 |---|---|---|
 |---|---|---|
