@@ -23,7 +23,7 @@
 
 ## Questionnaire in use as well as raw questionnaire results from the participants
 ### Questionnaire
-I took a questionnaire about the following items and personal information.
+We took a questionnaire about the following items and personal information.
 |Factor|English|日本語(Japanese)|
 |---|---|---|
 |Experience|Your level of familiarity with Twitch | Twitchの親しみやすさ|
