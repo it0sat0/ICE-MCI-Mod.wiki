@@ -20,6 +20,7 @@
 |---|Your level of familiarity with Twitch | Twitchの親しみやすさ|
 |---|Which of the following categories best describes your experience on adventure games? | あなたのアドベンチャーゲームの経験に関して、以下のカテゴリのうちどれが最も当てはまりますか？|
 |---|Which of the following categories best describes your experience on Minecraft? | あなたのマインクラフトの経験に関して、以下のカテゴリのうちどれが最も当てはまりますか？|
+|---|Which of the following categories best describes your experience on Sea Hero Quest? | あなたのSea Hero Questの経験に関して、以下のカテゴリのうちどれが最も当てはまりますか？|
 |---|I think it is easy to learn how to play the game by sending chat messages.|チャットメッセージの送信によるこのゲームのプレイ方法は学びやすいと思った。|
 |---|I find the controls of the game by sending chat messages to be straightforward.|チャットメッセージの送信によるこのゲームの操作方法は直感的だと感じた。|
 |---|I always know how to achieve my goals/objectives in the game.|このゲーム内の自分の課題・目標を達成する方法を常に把握できた。|
@@ -32,9 +33,10 @@
 |---|I feel the game allows me to be imaginative.|このゲームは、想像を膨らませてくれるゲームだと感じた。|
 |---|I feel creative while playing the game.|このゲームをプレイしている間、創造的になった。|
 |---|I feel the game gives me enough freedom to act how I want.|このゲームは自分が好きなように行動するのに十分な自由を与えてくれた。|
-|---|---|---|
-|---|---|---|
-|---|---|---|
+|---|I am in suspense about whether I will succeed in the game.|このゲームのプレイ中、ゲームプレイがうまくいくかどうかハラハラした。|
+|---|I feel successful when I overcome the obstacles in the game.|このゲームは、ゲーム中の困難を乗り越えたとき、達成感を得た。|
+|---|I want to do as well as possible during the game.|このゲームのプレイ中はできるだけ良いプレイがしたいと思った。|
+
 
 ## Demo video of our Minecraft mod’s gameplay
 [![](https://img.youtube.com/vi/spEoR9wM0CE/0.jpg)](https://www.youtube.com/watch?v=spEoR9wM0CE)
