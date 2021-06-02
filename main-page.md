@@ -17,4 +17,4 @@
 ## Questionnaire in use as well as raw questionnaire results from the participants
 
 ## Demo video of our Minecraft mod’s gameplay
-<!-- [![](https://img.youtube.com/vi/spEoR9wM0CE/0.jpg)](https://www.youtube.com/watch?v=spEoR9wM0CE) -->
+[![](https://img.youtube.com/vi/spEoR9wM0CE/0.jpg)](https://www.youtube.com/watch?v=spEoR9wM0CE)
