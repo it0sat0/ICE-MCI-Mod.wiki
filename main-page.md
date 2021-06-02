@@ -2,29 +2,23 @@
 
 
 ## Layouts of all the counterpart levels in SHQ and Minecraft
-<center>Level 1 / Level 1</center>
+<center>
+Level 1 / Level 1<br>
+<img src="https://github.com/it0sat0/ICE_MCI_Mod/blob/wiki/images/SHQ-1.PNG" width=250em height=250em> <img src="https://github.com/it0sat0/ICE_MCI_Mod/blob/wiki/images/MC-1.png" width=250em height=250em><br>
+<br>
+Level 2 / Level 2<br>
+<img src="https://github.com/it0sat0/ICE_MCI_Mod/blob/wiki/images/SHQ-2.PNG" width=250em height=250em> <img src="https://github.com/it0sat0/ICE_MCI_Mod/blob/wiki/images/MC-2.png" width=250em height=250em><br>
+<br>
+Level 6 / Level 3<br>
+<img src="https://github.com/it0sat0/ICE_MCI_Mod/blob/wiki/images/SHQ-6.PNG" width=250em height=250em> <img src="https://github.com/it0sat0/ICE_MCI_Mod/blob/wiki/images/MC-6.png" width=250em height=250em><br>
+<br>
+Level 8 / Level 4<br>
+<img src="https://github.com/it0sat0/ICE_MCI_Mod/blob/wiki/images/SHQ-8.PNG" width=250em height=250em> <img src="https://github.com/it0sat0/ICE_MCI_Mod/blob/wiki/images/MC-8.png" width=250em height=250em><br>
+<br>
+Level 11 / Level 5<br>
+<img src="https://github.com/it0sat0/ICE_MCI_Mod/blob/wiki/images/SHQ-11.PNG" width=250em height=250em> <img src="https://github.com/it0sat0/ICE_MCI_Mod/blob/wiki/images/MC-11.png" width=250em height=250em><br>
 
-<center><img src="https://github.com/it0sat0/ICE_MCI_Mod/blob/wiki/images/SHQ-1.PNG" width=250em height=250em> <img src="https://github.com/it0sat0/ICE_MCI_Mod/blob/wiki/images/MC-1.png" width=250em height=250em></center>
-
-
-<center>Level 2 / Level 2</center>
-
-<center><img src="https://github.com/it0sat0/ICE_MCI_Mod/blob/wiki/images/SHQ-2.PNG" width=250em height=250em> <img src="https://github.com/it0sat0/ICE_MCI_Mod/blob/wiki/images/MC-2.png" width=250em height=250em></center>
-
-
-<center>Level 6 / Level 3</center>
-
-<center><img src="https://github.com/it0sat0/ICE_MCI_Mod/blob/wiki/images/SHQ-6.PNG" width=250em height=250em> <img src="https://github.com/it0sat0/ICE_MCI_Mod/blob/wiki/images/MC-6.png" width=250em height=250em></center>
-
-
-<center>Level 8 / Level 4</center>
-
-<center><img src="https://github.com/it0sat0/ICE_MCI_Mod/blob/wiki/images/SHQ-8.PNG" width=250em height=250em> <img src="https://github.com/it0sat0/ICE_MCI_Mod/blob/wiki/images/MC-8.png" width=250em height=250em></center>
-
-
-<center>Level 11 / Level 5</center>
-
-<center><img src="https://github.com/it0sat0/ICE_MCI_Mod/blob/wiki/images/SHQ-11.PNG" width=250em height=250em> <img src="https://github.com/it0sat0/ICE_MCI_Mod/blob/wiki/images/MC-11.png" width=250em height=250em></center>
+</center>
 
 ##  Source code of the proposed system
 
