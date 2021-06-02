@@ -17,10 +17,10 @@
 ## Questionnaire in use as well as raw questionnaire results from the participants
 |Factor|English|日本語(Japanese)|
 |---|---|---|
-|---|Your level of familiarity with Twitch | Twitchの親しみやすさ|
-|---|Which of the following categories best describes your experience on adventure games? | あなたのアドベンチャーゲームの経験に関して、以下のカテゴリのうちどれが最も当てはまりますか？|
-|---|Which of the following categories best describes your experience on Minecraft? | あなたのマインクラフトの経験に関して、以下のカテゴリのうちどれが最も当てはまりますか？|
-|---|Which of the following categories best describes your experience on Sea Hero Quest? | あなたのSea Hero Questの経験に関して、以下のカテゴリのうちどれが最も当てはまりますか？|
+|Experience|Your level of familiarity with Twitch | Twitchの親しみやすさ|
+|Experience|Which of the following categories best describes your experience on adventure games? | あなたのアドベンチャーゲームの経験に関して、以下のカテゴリのうちどれが最も当てはまりますか？|
+|Experience(Sea Hero Quest only)|Which of the following categories best describes your experience on Sea Hero Quest? | あなたのSea Hero Questの経験に関して、以下のカテゴリのうちどれが最も当てはまりますか？|
+|Experience(Minecraft only)|Which of the following categories best describes your experience on Minecraft? | あなたのマインクラフトの経験に関して、以下のカテゴリのうちどれが最も当てはまりますか？|
 |Usability/Playability|I think it is easy to learn how to play the game by sending chat messages.|チャットメッセージの送信によるこのゲームのプレイ方法は学びやすいと思った。|
 |Usability/Playability|I find the controls of the game by sending chat messages to be straightforward.|チャットメッセージの送信によるこのゲームの操作方法は直感的だと感じた。|
 |Usability/Playability|I always know how to achieve my goals/objectives in the game.|このゲーム内の自分の課題・目標を達成する方法を常に把握できた。|
