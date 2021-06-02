@@ -23,6 +23,7 @@
 
 ## Questionnaire in use as well as raw questionnaire results from the participants
 ### Questionnaire
+I took a questionnaire about the following items and personal information.
 |Factor|English|日本語(Japanese)|
 |---|---|---|
 |Experience|Your level of familiarity with Twitch | Twitchの親しみやすさ|
@@ -47,7 +48,7 @@
 
 ### questionnaire results
 [Here](https://github.com/it0sat0/ICE-MCI-Mod/tree/main/data/GUESS) are the results of the questionnaire after each gameplay.  
-The personally identifiable data acquired during the questionnaire is deleted when it is published.
+The personal information acquired during the questionnaire is deleted when it is published.
 
 ## Demo video of our Minecraft mod’s gameplay
 [![](https://img.youtube.com/vi/spEoR9wM0CE/0.jpg)](https://www.youtube.com/watch?v=spEoR9wM0CE)
