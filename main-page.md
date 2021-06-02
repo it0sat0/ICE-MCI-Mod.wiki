@@ -15,8 +15,8 @@
 ##  Source code of the proposed system
 
 ## Questionnaire in use as well as raw questionnaire results from the participants
-|---|---|---|
-|---|---|---|
+|---|Your level of familiarity with Twitch | Twitchの親しみやすさ|
+|---|Which of the following categories best describes your experience on adventure games? | あなたのアドベンチャーゲームの経験に関して、以下のカテゴリのうちどれが最も当てはまりますか？|
 |---|---|---|
 
 ## Demo video of our Minecraft mod’s gameplay
