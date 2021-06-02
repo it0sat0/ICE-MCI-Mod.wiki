@@ -23,6 +23,7 @@ Level 11 / Level 5<br>
 ##  Source code of the proposed system
 
 ## Questionnaire in use as well as raw questionnaire results from the participants
+### Questionnaire
 |Factor|English|日本語(Japanese)|
 |---|---|---|
 |Experience|Your level of familiarity with Twitch | Twitchの親しみやすさ|
@@ -45,6 +46,9 @@ Level 11 / Level 5<br>
 |Personal Gratification|I feel successful when I overcome the obstacles in the game.|このゲームは、ゲーム中の困難を乗り越えたとき、達成感を得た。|
 |Personal Gratification|I want to do as well as possible during the game.|このゲームのプレイ中はできるだけ良いプレイがしたいと思った。|
 
+### questionnaire results
+[Here](https://github.com/it0sat0/ICE-MCI-Mod/tree/main/data/GUESS) are the results of the questionnaire after each gameplay.  
+The personally identifiable data acquired during the questionnaire is deleted when it is published.
 
 ## Demo video of our Minecraft mod’s gameplay
 [![](https://img.youtube.com/vi/spEoR9wM0CE/0.jpg)](https://www.youtube.com/watch?v=spEoR9wM0CE)
