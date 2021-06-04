@@ -1,9 +1,9 @@
 # Welcome to the ICE-MCI-Mod wiki!
 ## Contents
-* [Layouts of all the counterpart levels in SHQ and Minecraft](https://github.com/it0sat0/ICE-MCI-Mod/wiki/main-page/_edit#layouts-of-all-the-counterpart-levels-in-shq-and-minecraft)
-* [Questionnaire in use as well as raw questionnaire results from the participants](https://github.com/it0sat0/ICE-MCI-Mod/wiki/main-page/_edit#source-code-of-the-proposed-system)
-* [Questionnaire results](https://github.com/it0sat0/ICE-MCI-Mod/wiki/main-page/_edit#questionnaire-in-use-as-well-as-raw-questionnaire-results-from-the-participants)
-* [Demo video of our Minecraft mod’s gameplay](https://github.com/it0sat0/ICE-MCI-Mod/wiki/main-page/_edit#demo-video-of-our-minecraft-mods-gameplay)
+* [Layouts of all the counterpart levels in SHQ and Minecraft](https://github.com/it0sat0/ICE-MCI-Mod/wiki/main-page#layouts-of-all-the-counterpart-levels-in-shq-and-minecraft)
+* [Questionnaire in use as well as raw questionnaire results from the participants](https://github.com/it0sat0/ICE-MCI-Mod/wiki/main-page/source-code-of-the-proposed-system)
+* [Questionnaire results](https://github.com/it0sat0/ICE-MCI-Mod/wiki/main-page/questionnaire-in-use-as-well-as-raw-questionnaire-results-from-the-participants)
+* [Demo video of our Minecraft mod’s gameplay](https://github.com/it0sat0/ICE-MCI-Mod/wiki/main-page/demo-video-of-our-minecraft-mods-gameplay)
 
 ## Layouts of all the counterpart levels in SHQ and Minecraft
 
