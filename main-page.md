@@ -48,7 +48,7 @@ We took a questionnaire about the following items and personal information.
 |Personal Gratification|I feel successful when I overcome the obstacles in the game.|このゲームは、ゲーム中の困難を乗り越えたとき、達成感を得た。|
 |Personal Gratification|I want to do as well as possible during the game.|このゲームのプレイ中はできるだけ良いプレイがしたいと思った。|
 
-### questionnaire results
+### Questionnaire results
 [Here](https://github.com/it0sat0/ICE-MCI-Mod/tree/main/data/GUESS) are the results of the questionnaire after each gameplay.  
 Personal information acquired during the questionnaire was deleted for privacy protection.
 
