@@ -50,7 +50,7 @@ We took a questionnaire about the following items and personal information.
 
 ### questionnaire results
 [Here](https://github.com/it0sat0/ICE-MCI-Mod/tree/main/data/GUESS) are the results of the questionnaire after each gameplay.  
-The personal information acquired during the questionnaire is deleted when it is published.
+Personal information acquired during the questionnaire was deleted for privacy protection.
 
 ## Demo video of our Minecraft mod’s gameplay
 [![](https://img.youtube.com/vi/spEoR9wM0CE/0.jpg)](https://www.youtube.com/watch?v=spEoR9wM0CE)
