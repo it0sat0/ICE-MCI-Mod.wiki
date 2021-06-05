@@ -57,4 +57,5 @@ We took a questionnaire about the following items and personal information.
 Personal information acquired during the questionnaire was deleted for privacy protection.
 
 ## Demo video of our Minecraft mod’s gameplay
+Click the image and go to Youtube.
 [![](https://img.youtube.com/vi/4_XRjOF1wZw/0.jpg)](https://www.youtube.com/watch?v=4_XRjOF1wZw)
