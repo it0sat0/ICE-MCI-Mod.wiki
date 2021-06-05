@@ -51,6 +51,12 @@ We took a questionnaire about the following items and personal information.
 |Personal Gratification|I am in suspense about whether I will succeed in the game.|このゲームのプレイ中、ゲームプレイがうまくいくかどうかハラハラした。|
 |Personal Gratification|I feel successful when I overcome the obstacles in the game.|このゲームは、ゲーム中の困難を乗り越えたとき、達成感を得た。|
 |Personal Gratification|I want to do as well as possible during the game.|このゲームのプレイ中はできるだけ良いプレイがしたいと思った。|
+  
+Since the answers to the following three items are reversed from those of the other items, post-processing is performed using the formula "Value after processing = 6 - Value before processing".
+* Your level of familiarity with Twitch
+* Which of the following categories best describes your experience on adventure games?
+* I feel bored while playing the game.
+
 
 ### Questionnaire results
 [Here](https://github.com/it0sat0/ICE-MCI-Mod/tree/main/data/GUESS) are the results of the questionnaire after each gameplay.  
