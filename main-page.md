@@ -2,6 +2,7 @@
 ## Contents
 * [Layouts of all the counterpart levels in SHQ and Minecraft](https://github.com/it0sat0/ICE-MCI-Mod/wiki/main-page#layouts-of-all-the-counterpart-levels-in-shq-and-minecraft)
 * [Questionnaire in use as well as raw questionnaire results from the participants](https://github.com/it0sat0/ICE-MCI-Mod/wiki/main-page#source-code-of-the-proposed-system)
+* [Play data of each player](https://github.com/it0sat0/ICE-MCI-Mod/wiki/main-page#questionnaire-in-use-as-well-as-raw-questionnaire-results-from-the-participants)
 * [Questionnaire results](https://github.com/it0sat0/ICE-MCI-Mod/wiki/main-page#questionnaire-in-use-as-well-as-raw-questionnaire-results-from-the-participants)
 * [Demo video of our Minecraft mod’s gameplay](https://github.com/it0sat0/ICE-MCI-Mod/wiki/main-page#demo-video-of-our-minecraft-mods-gameplay)
 
@@ -26,6 +27,12 @@
 ##  Source code of the proposed system
 This system consists of three java files and multiple recipes.  
 All files can be found [here](https://github.com/it0sat0/ICE-MCI-Mod/tree/main/MinecraftMod).
+
+
+## Play data of each player
+[](ここに、「以下に各ゲームをプレイしたデータを、被験者ごとに保存している」的な文章を載せる)
+[Minecraft's data](https://github.com/it0sat0/ICE-MCI-Mod/tree/main/data/minecraft_play_data)  
+[Sea Hero Quest's data](https://github.com/it0sat0/ICE-MCI-Mod/tree/main/data/SHQ_play_data)
 
 ## Questionnaire in use as well as raw questionnaire results from the participants
 ### Questionnaire
