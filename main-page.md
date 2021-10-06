@@ -2,6 +2,7 @@
 ## Contents
 * [Layouts of all the counterpart levels in SHQ and Minecraft](https://github.com/it0sat0/ICE-MCI-Mod/wiki/main-page#layouts-of-all-the-counterpart-levels-in-shq-and-minecraft)
 * [Questionnaire in use as well as raw questionnaire results from the participants](https://github.com/it0sat0/ICE-MCI-Mod/wiki/main-page#source-code-of-the-proposed-system)
+* [Environment used and flow of experimental data acquisition](https://github.com/it0sat0/ICE-MCI-Mod/wiki/main-page#environment-used-and-flow-of-experimental-data-acquisition)
 * [Play data of each player](https://github.com/it0sat0/ICE-MCI-Mod/wiki/main-page#play-data-of-each-player)
 * [Questionnaire results](https://github.com/it0sat0/ICE-MCI-Mod/wiki/main-page#questionnaire-in-use-as-well-as-raw-questionnaire-results-from-the-participants)
 * [Demo video of our Minecraft mod’s gameplay](https://github.com/it0sat0/ICE-MCI-Mod/wiki/main-page#demo-video-of-our-minecraft-mods-gameplay)
